@@ -1,0 +1,12 @@
+{
+  "title": "The Tank That Turned Night into Day",
+  "type": "Fact",
+  "subtitle": "The secret searchlight tank of World War Two",
+  "blurb": "A strange armoured tank carried a lamp bright enough to light a river. Discover the secret machine that helped engineers work through the night.",
+  "tags": [
+    { "icon": "terrain", "text": "Army vehicles" },
+    { "icon": "wrench", "text": "Real history" },
+    { "icon": "book", "text": "~5 min read" },
+    { "icon": "star", "text": "3 challenge questions" }
+  ]
+}
