@@ -1,0 +1,12 @@
+{
+  "title": "The 4x4 Buried by the Blizzard",
+  "type": "Fiction",
+  "subtitle": "A winter recovery mission with Tom and Scout",
+  "blurb": "A ranger’s 4x4 has sunk into a deep snowdrift. Tom and Scout join a careful rescue using shovels, traction boards and one steady winch pull.",
+  "tags": [
+    { "icon": "terrain", "text": "4x4 recovery" },
+    { "icon": "wrench", "text": "Real winch facts" },
+    { "icon": "book", "text": "~5 min read" },
+    { "icon": "star", "text": "3 challenge questions" }
+  ]
+}
