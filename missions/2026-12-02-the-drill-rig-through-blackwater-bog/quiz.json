@@ -1,0 +1,19 @@
+{
+  "questions": [
+    {
+      "text": "What made a firmer path across the soft peat?",
+      "choices": ["Road mats", "Tree branches"],
+      "correct": 1
+    },
+    {
+      "text": "What did Mia use when the wheels began to spin?",
+      "choices": ["A faster gear", "The differential lock"],
+      "correct": 2
+    },
+    {
+      "text": "Why did the drill rig lower four strong legs?",
+      "choices": ["To hold it steady", "To make it taller"],
+      "correct": 1
+    }
+  ]
+}
