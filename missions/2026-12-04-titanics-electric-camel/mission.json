@@ -1,0 +1,12 @@
+{
+  "title": "Titanic's Electric Camel",
+  "type": "Fact",
+  "subtitle": "A true story from Titanic's gymnasium",
+  "blurb": "Titanic carried bikes that went nowhere and a camel with no legs. Step inside its strange 1912 gym and discover how the machines moved.",
+  "tags": [
+    { "icon": "terrain", "text": "Titanic in 1912" },
+    { "icon": "wrench", "text": "Real ship facts" },
+    { "icon": "book", "text": "~5 min read" },
+    { "icon": "star", "text": "3 challenge questions" }
+  ]
+}
