@@ -1,0 +1,178 @@
+{
+  "title": "The Balloon Over Blackout Hill",
+  "subtitle": "A World War Two adventure with Tom and Scout",
+  "cover": "cover.png",
+  "start": "blackout-hill",
+  "nodes": {
+    "blackout-hill": {
+      "text": "In 1941, a silver barrage balloon floated above Blackout Hill. It was tied to a steel cable and a powerful winch.\n\nTom and Scout arrived just as dark storm clouds covered the moon.",
+      "image": "scene-hill.png",
+      "choices": [
+        { "text": "Check the balloon shed", "next": "shed-check" },
+        { "text": "Read the weather board", "next": "weather-board" }
+      ]
+    },
+    "shed-check": {
+      "text": "Inside the wooden shed, Tom found coils of rope, thick gloves and rows of heavy sandbags. The balloon crew used these things to hold equipment steady.\n\nScout sniffed a damp trail leading towards the mooring field.",
+      "choices": [
+        { "text": "Inspect the cable kit", "next": "cable-kit" },
+        { "text": "Follow the damp trail", "next": "mooring-ring" }
+      ]
+    },
+    "weather-board": {
+      "text": "The weather board showed a strong wind from the west. A fresh note warned that harder gusts were coming.\n\nAbove Tom, the balloon pulled at its cable like a giant fish on a line.",
+      "image": "scene-hill.png",
+      "choices": [
+        { "text": "Warn Sergeant May", "next": "wind-warning" },
+        { "text": "Check the wind flag", "next": "flag-check" }
+      ]
+    },
+    "cable-kit": {
+      "text": "The cable kit held leather gloves, marker flags and a speaking tube. Only trained adults could touch the steel cable.\n\nTom could still help by carrying safe equipment and marking the muddy ground.",
+      "choices": [
+        { "text": "Carry gloves to the crew", "next": "sandbag-line" },
+        { "text": "Mark the soft ground", "next": "mud-marker" }
+      ]
+    },
+    "wind-warning": {
+      "text": "Sergeant May looked at the clouds and ordered the balloon lower. A winch could reel its cable in, but the crew needed a clear route to the field.\n\nThe first drops of rain began to fall.",
+      "image": "scene-winch.png",
+      "choices": [
+        { "text": "Mark the upwind path", "next": "mud-marker" },
+        { "text": "Check the tractor path", "next": "tractor-path" }
+      ]
+    },
+    "mooring-ring": {
+      "text": "Scout stopped beside a metal ring set deep in concrete. One of its sandbag lines had slipped loose in the rain.\n\nTom stayed behind the safety fence and called Sergeant May over.",
+      "choices": [
+        { "text": "Fetch more sandbags", "next": "sandbag-line" },
+        { "text": "Guide the tractor crew", "next": "tractor-path" }
+      ]
+    },
+    "flag-check": {
+      "text": "The wind flag snapped straight and hard. The western sky had almost vanished behind rain.\n\nTom knew the crew needed the newest weather report before choosing where to secure the balloon.",
+      "image": "scene-hill.png",
+      "choices": [
+        { "text": "Call the weather post", "next": "radio-message" },
+        { "text": "Run to the winch crew", "next": "wind-warning" }
+      ]
+    },
+    "sandbag-line": {
+      "text": "Sergeant May's crew stacked fresh sandbags beside the mooring gear. During World War Two, many women served on balloon sites and learned to handle heavy equipment in all weathers.\n\nTom kept safely outside the cable lane.",
+      "choices": [
+        { "text": "Prepare the shed lamp", "next": "shed-lamp" },
+        { "text": "Scout the short route", "next": "short-route" }
+      ]
+    },
+    "mud-marker": {
+      "text": "Tom placed small flags around a patch of deep mud. The winch lorry must not sink while the balloon was pulling on it.\n\nThere were two possible routes across the field.",
+      "choices": [
+        { "text": "Try the short muddy route", "next": "short-route" },
+        { "text": "Use the long firm route", "next": "firm-route" }
+      ]
+    },
+    "tractor-path": {
+      "text": "A fallen branch blocked the tractor path. Beyond it, the ground was firm and led straight to the balloon field.\n\nThe lower meadow was open too, but rainwater was gathering there.",
+      "image": "scene-winch.png",
+      "choices": [
+        { "text": "Clear the branch safely", "next": "firm-route" },
+        { "text": "Use the lower meadow", "next": "lower-meadow" }
+      ]
+    },
+    "radio-message": {
+      "text": "The weather post answered at once. A line of fierce gusts would reach Blackout Hill very soon.\n\nTom repeated every word carefully. There was time to act, but no time to waste.",
+      "choices": [
+        { "text": "Tell the balloon crew", "next": "lower-meadow" },
+        { "text": "Tell the lorry driver", "next": "firm-route" }
+      ]
+    },
+    "shed-lamp": {
+      "text": "Tom lit a hooded lamp inside the shed. Its cover kept the glow low during the blackout.\n\nThe crew could use it to see ropes and tools without shining a bright light into the night sky.",
+      "choices": [
+        { "text": "Signal the winch crew", "next": "winch-ready" },
+        { "text": "Lay out the shed ropes", "next": "shed-ropes" }
+      ]
+    },
+    "short-route": {
+      "text": "The winch lorry entered the short route. Its rear tyres pressed deep into the mud, and the driver stopped before they could spin.\n\nTom spotted wooden ground mats stacked near the fence.",
+      "image": "scene-storm.png",
+      "choices": [
+        { "text": "Lay down the ground mats", "next": "ground-mats" },
+        { "text": "Turn onto the firm route", "next": "firm-route" }
+      ]
+    },
+    "firm-route": {
+      "text": "The lorry followed the longer path and reached the field on firm ground. Its winch could carry thousands of metres of cable.\n\nSergeant May now had two safe places to hold the balloon.",
+      "choices": [
+        { "text": "Use the concrete ring", "next": "winch-ready" },
+        { "text": "Use the mobile winch", "next": "mobile-anchor" }
+      ]
+    },
+    "lower-meadow": {
+      "text": "A gust pushed the great balloon sideways above the meadow. Sergeant May ordered everyone behind the marked fence while the trained crew controlled the cable.\n\nTom saw two ways to help from safety.",
+      "image": "scene-storm.png",
+      "choices": [
+        { "text": "Clear the cable lane", "next": "mobile-anchor" },
+        { "text": "Guide people to shelter", "next": "clear-cable-lane" }
+      ]
+    },
+    "winch-ready": {
+      "text": "The winch engine rumbled. Slowly, the steel cable wound onto its drum and the silver balloon came down through the rain.\n\nThe crew could lower it into the shed or secure it close to the ground.",
+      "image": "scene-winch.png",
+      "choices": [
+        { "text": "Guide it towards the shed", "next": "shed-ropes" },
+        { "text": "Secure it near the ground", "next": "ground-mats" }
+      ]
+    },
+    "shed-ropes": {
+      "text": "The shed ropes were ready. One controlled the balloon's nose and one controlled its tail.\n\nThe storm struck the roof with a roar, but the crew kept the balloon straight and steady.",
+      "choices": [
+        { "text": "Pull it fully inside", "next": "ending-shed-safe" },
+        { "text": "Stop and inspect the fabric", "next": "ending-dawn-repair" }
+      ]
+    },
+    "ground-mats": {
+      "text": "The crew placed wide wooden mats beneath the lorry tyres. The mats spread its weight across the soft field.\n\nThe mobile winch moved forward again, with its cable drum turning slowly.",
+      "image": "scene-storm.png",
+      "choices": [
+        { "text": "Hold the balloon low", "next": "mobile-anchor" },
+        { "text": "Add a second anchor line", "next": "clear-cable-lane" }
+      ]
+    },
+    "mobile-anchor": {
+      "text": "The lorry became a strong mobile anchor. Its winch held the balloon low enough to escape the worst wind.\n\nSergeant May could keep a night watch or finish bringing the balloon down.",
+      "choices": [
+        { "text": "Begin the night watch", "next": "ending-low-watch" },
+        { "text": "Bring it into the shed", "next": "ending-shed-safe" }
+      ]
+    },
+    "clear-cable-lane": {
+      "text": "Everyone moved behind the safety fence. The cable lane was empty, and the crew added another anchor line without anyone crossing beneath it.\n\nThe balloon now had two secure ways to face the storm.",
+      "choices": [
+        { "text": "Keep the mobile site ready", "next": "ending-mobile-ready" },
+        { "text": "Lower it for a full check", "next": "ending-dawn-repair" }
+      ]
+    },
+    "ending-shed-safe": {
+      "text": "The silver balloon slid into the long wooden shed. The crew tied its nose and tail, then shut the great doors against the storm.\n\nTom shared hot cocoa with Sergeant May. Scout slept beside the quiet winch.",
+      "image": "scene-shed.png",
+      "ending": "You brought the barrage balloon safely home!"
+    },
+    "ending-low-watch": {
+      "text": "The balloon floated low and steady above the firm field. Through the night, the crew checked the winch, cable and weather while rain swept across Blackout Hill.\n\nBy sunrise, the storm had passed.",
+      "image": "scene-hill.png",
+      "ending": "You completed the moonlit balloon watch!"
+    },
+    "ending-mobile-ready": {
+      "text": "The mobile winch held firm beside its wooden mats and two anchor lines. Sergeant May's crew stayed ready through the storm.\n\nTom had helped keep the cable lane clear and the whole site safe.",
+      "image": "scene-winch.png",
+      "ending": "You made the mobile balloon site storm ready!"
+    },
+    "ending-dawn-repair": {
+      "text": "The crew lowered the balloon onto the grass and found one small tear. They patched the strong fabric inside the warm shed.\n\nAt dawn, the silver balloon was ready to rise again.",
+      "image": "scene-shed.png",
+      "ending": "You helped repair the balloon before sunrise!"
+    }
+  }
+}
+
