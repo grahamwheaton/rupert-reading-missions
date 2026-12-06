@@ -1,0 +1,19 @@
+{
+  "questions": [
+    {
+      "text": "When was D-Day first planned?",
+      "choices": ["5 June", "15 June"],
+      "correct": 1
+    },
+    {
+      "text": "Why was D-Day delayed?",
+      "choices": ["The maps were lost", "A storm was coming"],
+      "correct": 2
+    },
+    {
+      "text": "What did James find?",
+      "choices": ["A short weather break", "A hidden ship"],
+      "correct": 1
+    }
+  ]
+}
