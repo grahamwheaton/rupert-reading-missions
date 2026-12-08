@@ -1,0 +1,19 @@
+{
+  "questions": [
+    {
+      "text": "Why move the hives at night?",
+      "choices": ["Most bees were home", "The bees needed rain"],
+      "correct": 1
+    },
+    {
+      "text": "What did Tom see?",
+      "choices": ["A fox on the roof", "A loose strap end"],
+      "correct": 2
+    },
+    {
+      "text": "Why did the hives have mesh?",
+      "choices": ["To let fresh air in", "To make them heavier"],
+      "correct": 1
+    }
+  ]
+}

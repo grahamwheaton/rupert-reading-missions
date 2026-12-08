@@ -1,0 +1,12 @@
+{
+  "title": "The Midnight Beehive Run",
+  "type": "Fiction",
+  "subtitle": "A night cargo mission with Tom and Scout",
+  "blurb": "Twelve humming beehives must reach an orchard before dawn. When a strap comes loose on Crow Hill, Tom spots the danger in his mirror.",
+  "tags": [
+    { "icon": "terrain", "text": "Night cargo run" },
+    { "icon": "wrench", "text": "Real bee facts" },
+    { "icon": "book", "text": "~5 min read" },
+    { "icon": "star", "text": "3 challenge questions" }
+  ]
+}
