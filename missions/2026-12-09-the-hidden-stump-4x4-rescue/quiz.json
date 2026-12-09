@@ -1,0 +1,19 @@
+{
+  "questions": [
+    {
+      "text": "What was under the ferns?",
+      "choices": ["A wide tree stump", "A wooden bridge"],
+      "correct": 1
+    },
+    {
+      "text": "Why could the wheels not grip?",
+      "choices": ["They were too clean", "The middle was lifted"],
+      "correct": 2
+    },
+    {
+      "text": "What protected the oak tree?",
+      "choices": ["A wide tree strap", "A pile of leaves"],
+      "correct": 1
+    }
+  ]
+}
