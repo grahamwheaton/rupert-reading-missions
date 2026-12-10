@@ -4,9 +4,9 @@
   "subtitle": "A heavy hauling mission with Tom and Scout",
   "blurb": "Two giant cable drums must reach a storm-damaged radio tower. When a muddy bend begins to sink, Tom spots a safer line across Raven Ridge.",
   "tags": [
-    "SnowRunner-style haul",
-    "Heavy truck facts",
-    "~5 min read",
-    "3 challenge questions"
+    { "icon": "terrain", "text": "SnowRunner-style haul" },
+    { "icon": "wrench", "text": "Heavy truck facts" },
+    { "icon": "book", "text": "~5 min read" },
+    { "icon": "star", "text": "3 challenge questions" }
   ]
 }
