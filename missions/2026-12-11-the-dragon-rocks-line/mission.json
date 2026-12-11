@@ -1,0 +1,12 @@
+{
+  "title": "The Dragon Rocks Line",
+  "type": "Fiction",
+  "subtitle": "A mountain bike challenge with Tom and Scout",
+  "blurb": "Wet leaves hide a deep gap inside Dragon Rocks. Tom must inspect the trail, choose the safest line and keep his pedals clear of the stones.",
+  "tags": [
+    { "icon": "terrain", "text": "Mountain bike trail" },
+    { "icon": "wrench", "text": "Real riding skills" },
+    { "icon": "book", "text": "~5 min read" },
+    { "icon": "star", "text": "3 challenge questions" }
+  ]
+}
