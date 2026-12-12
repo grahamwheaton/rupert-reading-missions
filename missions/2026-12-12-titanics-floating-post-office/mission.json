@@ -1,0 +1,12 @@
+{
+  "title": "Titanic's Floating Post Office",
+  "type": "Fact",
+  "subtitle": "The busy mail room hidden deep inside the great ship",
+  "blurb": "Far below Titanic's decks, five skilled clerks raced to sort thousands of letters while the ship crossed the sea.",
+  "tags": [
+    { "icon": "terrain", "text": "Titanic history" },
+    { "icon": "wrench", "text": "How sea mail worked" },
+    { "icon": "book", "text": "~5 min read" },
+    { "icon": "star", "text": "3 challenge questions" }
+  ]
+}
