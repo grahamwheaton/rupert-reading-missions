@@ -1,0 +1,12 @@
+{
+  "title": "The Army Digger With No Driver",
+  "type": "Fact",
+  "subtitle": "Meet the remote-controlled Terrier engineering vehicle",
+  "blurb": "The Terrier is a 30-tonne armoured digger with cameras, tracks and a box of giant tools. It can even work while its crew stands far away.",
+  "tags": [
+    { "icon": "terrain", "text": "Army engineering vehicle" },
+    { "icon": "wrench", "text": "Remote-control technology" },
+    { "icon": "book", "text": "~5 min read" },
+    { "icon": "star", "text": "3 challenge questions" }
+  ]
+}

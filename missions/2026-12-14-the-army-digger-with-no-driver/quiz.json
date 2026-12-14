@@ -1,0 +1,19 @@
+{
+  "questions": [
+    {
+      "text": "What is the vehicle called?",
+      "choices": ["Terrier", "Tiger"],
+      "correct": 1
+    },
+    {
+      "text": "How can Terrier work without a crew inside?",
+      "choices": ["It follows a whistle", "It uses remote control"],
+      "correct": 2
+    },
+    {
+      "text": "What helps Terrier see around itself?",
+      "choices": ["Five cameras", "Five mirrors on poles"],
+      "correct": 1
+    }
+  ]
+}
