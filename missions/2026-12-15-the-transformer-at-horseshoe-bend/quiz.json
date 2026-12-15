@@ -1,0 +1,19 @@
+{
+  "questions": [
+    {
+      "text": "What was the truck carrying?",
+      "choices": ["A power transformer", "A wooden boat"],
+      "correct": 1
+    },
+    {
+      "text": "Why did the trailer have many axles?",
+      "choices": ["To make it look longer", "To spread the heavy load"],
+      "correct": 2
+    },
+    {
+      "text": "What helped the trailer turn?",
+      "choices": ["Steering rear wheels", "A rope tied to a tree"],
+      "correct": 1
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "The Transformer at Horseshoe Bend",
+  "type": "Fiction",
+  "subtitle": "A twelve-axle heavy haul through the mountains",
+  "blurb": "A giant power transformer must reach Pine Valley, but the trailer is longer than the sharpest bend. Driver Maya and her crew need every wheel to turn at just the right moment.",
+  "tags": [
+    { "icon": "terrain", "text": "Mountain cargo route" },
+    { "icon": "wrench", "text": "Heavy-haul steering" },
+    { "icon": "book", "text": "~5 min read" },
+    { "icon": "star", "text": "3 challenge questions" }
+  ]
+}
