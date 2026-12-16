@@ -1,0 +1,12 @@
+{
+  "title": "The Stretching Rope at Clay Hollow",
+  "type": "Fiction",
+  "subtitle": "A careful 4x4 recovery with Tom and Scout",
+  "blurb": "A farm 4x4 sinks into deep clay with a trailer of animal feed. The recovery team has no tree for a winch, but it does have a rope that works like a giant spring.",
+  "tags": [
+    { "icon": "terrain", "text": "Clay bog recovery" },
+    { "icon": "wrench", "text": "Kinetic recovery rope" },
+    { "icon": "book", "text": "~5 min read" },
+    { "icon": "star", "text": "3 challenge questions" }
+  ]
+}
