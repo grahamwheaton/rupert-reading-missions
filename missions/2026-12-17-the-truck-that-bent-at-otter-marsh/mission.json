@@ -1,0 +1,12 @@
+{
+  "title": "The Truck That Bent at Otter Marsh",
+  "type": "Fiction",
+  "subtitle": "An articulated cargo haul through deep mud",
+  "blurb": "Three bridge sections must cross a flooded marsh road. Tom and Scout watch a strange eight-wheel truck steer by bending in the middle.",
+  "tags": [
+    { "icon": "truck", "text": "Marsh cargo haul" },
+    { "icon": "terrain", "text": "Articulated 8x8 truck" },
+    { "icon": "book", "text": "~5 min read" },
+    { "icon": "star", "text": "3 challenge questions" }
+  ]
+}
