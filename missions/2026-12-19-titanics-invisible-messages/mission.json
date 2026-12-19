@@ -1,0 +1,12 @@
+{
+  "title": "Titanic's Invisible Messages",
+  "type": "Fact",
+  "subtitle": "How words crossed the sea without wires",
+  "blurb": "In 1912, Titanic's wireless room could send passenger messages and receive news while the ship was far from land.",
+  "tags": [
+    { "icon": "ship", "text": "Real Titanic history" },
+    { "icon": "radio", "text": "Marconi wireless" },
+    { "icon": "book", "text": "~5 min read" },
+    { "icon": "star", "text": "3 challenge questions" }
+  ]
+}

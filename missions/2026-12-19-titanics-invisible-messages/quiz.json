@@ -1,0 +1,19 @@
+{
+  "questions": [
+    {
+      "text": "How were messages tapped out?",
+      "choices": ["With dots and dashes", "With coloured flags"],
+      "correct": 1
+    },
+    {
+      "text": "Where were Titanic's aerial wires?",
+      "choices": ["Under the dining tables", "High between the masts"],
+      "correct": 2
+    },
+    {
+      "text": "What could wireless bring to the ship?",
+      "choices": ["News from shore", "Coal for the boilers"],
+      "correct": 1
+    }
+  ]
+}
