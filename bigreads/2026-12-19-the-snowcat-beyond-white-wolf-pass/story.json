@@ -1,0 +1,204 @@
+{
+  "title": "The Snowcat Beyond White Wolf Pass",
+  "subtitle": "A tracked rescue with Tom and Scout",
+  "cover": "cover.png",
+  "start": "white-wolf-pass",
+  "nodes": {
+    "white-wolf-pass": {
+      "text": "Snow covered White Wolf Pass. The weather station on the far mountain had lost power.\n\nTom and Scout climbed into Ranger Mara's orange snowcat. A new battery and a box of radio parts were strapped behind them.",
+      "image": "scene-pass.png",
+      "choices": [
+        { "text": "Study the route map", "next": "map-table" },
+        { "text": "Check the cargo straps", "next": "check-cargo" }
+      ]
+    },
+    "map-table": {
+      "text": "The map showed two ways up the mountain. The forest road was sheltered, but fallen trees might block it. The ridge road was shorter, but wind could pile snow across the track.\n\nMara let Tom choose their first route.",
+      "choices": [
+        { "text": "Take the forest road", "next": "forest-road" },
+        { "text": "Climb towards the ridge", "next": "ridge-road" }
+      ]
+    },
+    "check-cargo": {
+      "text": "Tom tugged each strap while Mara watched. The battery box did not move. The radio parts were dry inside a metal case.\n\nA low track entered the forest. Another route followed a frozen stream towards the pass.",
+      "choices": [
+        { "text": "Use the forest track", "next": "forest-road" },
+        { "text": "Follow the frozen stream", "next": "frozen-stream" }
+      ]
+    },
+    "forest-road": {
+      "text": "The snowcat crawled between dark pine trees. Its wide tracks pressed a broad path into the snow instead of cutting narrow tyre ruts.\n\nAhead, red snow poles marked one route. Fresh broken branches marked another.",
+      "image": "scene-forest.png",
+      "choices": [
+        { "text": "Follow the red snow poles", "next": "snow-poles" },
+        { "text": "Inspect the broken branches", "next": "fallen-pine" }
+      ]
+    },
+    "ridge-road": {
+      "text": "The snowcat climbed above the trees. Wind swept loose snow across the road like smoke.\n\nA striped wind marker pointed east. Farther uphill, a narrow ridge curved between two steep white slopes.",
+      "choices": [
+        { "text": "Check the wind marker", "next": "wind-marker" },
+        { "text": "Approach the narrow ridge", "next": "narrow-ridge" }
+      ]
+    },
+    "frozen-stream": {
+      "text": "The stream looked like a white road, but moving water could make ice thin underneath. Mara stopped the snowcat on firm ground.\n\nShe could measure the ice, or they could stay on the snowy bank.",
+      "image": "scene-ice.png",
+      "choices": [
+        { "text": "Let Mara measure the ice", "next": "test-ice" },
+        { "text": "Stay on the stream bank", "next": "use-bank" }
+      ]
+    },
+    "snow-poles": {
+      "text": "The red poles stood taller than Tom. They showed where the road lay when deep snow hid its edges.\n\nOne line crossed a deep drift. Another dropped into a quiet valley protected from the wind.",
+      "choices": [
+        { "text": "Cross the deep drift", "next": "deep-drift" },
+        { "text": "Enter the quiet valley", "next": "quiet-valley" }
+      ]
+    },
+    "fallen-pine": {
+      "text": "A pine tree had fallen across the forest road. Its top branches were buried, but its trunk was clear.\n\nMara could use the snowcat's small blade to move it, or take a sloping path around it.",
+      "choices": [
+        { "text": "Move the tree with the blade", "next": "clear-tree" },
+        { "text": "Try the sloping detour", "next": "detour-slope" }
+      ]
+    },
+    "wind-marker": {
+      "text": "The marker spun quickly in the wind. Mara read the dial inside its post. The ridge was still open, but stronger gusts were coming.\n\nThey could cross now or turn into the sheltered valley.",
+      "choices": [
+        { "text": "Cross the ridge now", "next": "narrow-ridge" },
+        { "text": "Use the sheltered valley", "next": "quiet-valley" }
+      ]
+    },
+    "narrow-ridge": {
+      "text": "Mara kept the snowcat in the middle of the marked track. Tom saw a dark lower route below them. A stone cairn stood ahead where the ridge became wider.\n\nScout sat very still beside the cargo box.",
+      "choices": [
+        { "text": "Descend to the lower track", "next": "lower-track" },
+        { "text": "Continue to the stone cairn", "next": "ridge-cairn" }
+      ]
+    },
+    "test-ice": {
+      "text": "Mara drilled a small test hole while Tom and Scout stayed inside the snowcat. Her gauge showed that the ice near the centre was too thin for the heavy machine.\n\nThey needed the bank route instead.",
+      "choices": [
+        { "text": "Check the cracked edge", "next": "ice-crack" },
+        { "text": "Turn onto the bank", "next": "use-bank" }
+      ]
+    },
+    "use-bank": {
+      "text": "The bank was rough but solid. The snowcat's tracks climbed over frozen lumps without spinning.\n\nA sloping path rose into the trees. The stream bank also continued towards a wall of wind blown snow.",
+      "choices": [
+        { "text": "Climb the sloping path", "next": "detour-slope" },
+        { "text": "Approach the snow wall", "next": "deep-drift" }
+      ]
+    },
+    "deep-drift": {
+      "text": "The drift reached above the snowcat's bonnet. Mara pushed gently, but the snow packed under the front blade. She stopped before the tracks dug in.\n\nA strong pine stood nearby, and the route behind remained clear.",
+      "image": "scene-forest.png",
+      "choices": [
+        { "text": "Use the winch on the pine", "next": "use-winch" },
+        { "text": "Reverse to another route", "next": "reverse-route" }
+      ]
+    },
+    "quiet-valley": {
+      "text": "The valley was calm and full of soft blue shadows. Wide tracks spread the snowcat's weight over more snow than ordinary tyres could.\n\nTom spotted an old weather shed and a narrow snow bridge over a stream.",
+      "choices": [
+        { "text": "Visit the weather shed", "next": "weather-shed" },
+        { "text": "Inspect the snow bridge", "next": "snow-bridge" }
+      ]
+    },
+    "clear-tree": {
+      "text": "Mara lowered the blade and pushed the trunk slowly. Snow fell from the branches as the pine rolled to the safe side of the road.\n\nThe cleared track led towards the valley, while red poles climbed into deeper snow.",
+      "choices": [
+        { "text": "Drive into the valley", "next": "quiet-valley" },
+        { "text": "Follow the climbing poles", "next": "deep-drift" }
+      ]
+    },
+    "detour-slope": {
+      "text": "The snowcat leaned as it crossed the slope. Mara kept both tracks moving at the same slow speed.\n\nBelow them was a firm lower track. Ahead, a narrow snow bridge crossed a dark stream channel.",
+      "choices": [
+        { "text": "Drop to the lower track", "next": "lower-track" },
+        { "text": "Inspect the snow bridge", "next": "snow-bridge" }
+      ]
+    },
+    "lower-track": {
+      "text": "The lower track followed the mountain without steep drops. Old wooden signs pointed towards the weather shed.\n\nThen Tom noticed a jagged crack where stream ice met the road. They could investigate it or turn uphill.",
+      "choices": [
+        { "text": "Head for the weather shed", "next": "weather-shed" },
+        { "text": "Study the ice crack", "next": "ice-crack" }
+      ]
+    },
+    "ridge-cairn": {
+      "text": "The stone cairn marked the highest safe crossing. Beyond it, the weather station's roof appeared through blowing snow. Its radio mast stood dark against the sky.\n\nThey could aim for the building or reach the mast first.",
+      "choices": [
+        { "text": "Drive to the station shed", "next": "weather-shed" },
+        { "text": "Approach the radio mast", "next": "radio-mast" }
+      ]
+    },
+    "ice-crack": {
+      "text": "Mara found running water beneath the crack. The snowcat must not cross there. Tom used the map to find two safer choices.\n\nOne was a marked snow bridge. The other returned to the high route.",
+      "image": "scene-ice.png",
+      "choices": [
+        { "text": "Find the marked snow bridge", "next": "snow-bridge" },
+        { "text": "Return to the high route", "next": "reverse-route" }
+      ]
+    },
+    "use-winch": {
+      "text": "Mara wrapped a tree strap around the strong pine and joined the winch rope to it. Everyone stayed inside while the winch pulled.\n\nThe snowcat climbed onto firm snow, and Mara packed the rope away.",
+      "choices": [
+        { "text": "Continue towards the mast", "next": "radio-mast" },
+        { "text": "Aim for the station shed", "next": "weather-shed" }
+      ]
+    },
+    "reverse-route": {
+      "text": "Mara reversed along their own track until there was room to turn. The marks they had made in the snow helped them find firm ground again.\n\nThe station roof and radio mast were both visible uphill.",
+      "choices": [
+        { "text": "Climb towards the mast", "next": "radio-mast" },
+        { "text": "Take the track to the shed", "next": "weather-shed" }
+      ]
+    },
+    "snow-bridge": {
+      "text": "The marked bridge was not made of loose snow. It was a solid wooden crossing hidden beneath winter drifts. Mara checked its weight sign before driving over.\n\nThe weather station waited just above them.",
+      "image": "scene-ice.png",
+      "choices": [
+        { "text": "Reach the radio mast", "next": "radio-mast" },
+        { "text": "Park beside the shed", "next": "weather-shed" }
+      ]
+    },
+    "weather-shed": {
+      "text": "The snowcat reached the weather station. Inside, the old battery was almost empty. The heater and weather computer could not both run.\n\nTom and Mara unloaded the new battery and chose what to restore first.",
+      "image": "scene-station.png",
+      "choices": [
+        { "text": "Power the weather computer", "next": "ending-power" },
+        { "text": "Power the shelter heater", "next": "ending-shelter" }
+      ]
+    },
+    "radio-mast": {
+      "text": "At the mast, ice covered the radio box. Mara brushed it clear and found one loose cable. The new parts could repair the signal or improve the storm sensor.\n\nTom held the tool bag while she worked.",
+      "image": "scene-station.png",
+      "choices": [
+        { "text": "Repair the radio signal", "next": "ending-signal" },
+        { "text": "Repair the storm sensor", "next": "ending-forecast" }
+      ]
+    },
+    "ending-power": {
+      "text": "The new battery woke the weather computer. Fresh numbers appeared on its screen, and the station sent a full report down the mountain.\n\nTom had helped restore the forecast before the next storm arrived.",
+      "image": "scene-station.png",
+      "ending": "You restored the mountain forecast!"
+    },
+    "ending-shelter": {
+      "text": "Warm air filled the emergency shelter. Lost walkers would now have a safe place to wait during a storm. Mara used the remaining power to send a short report.\n\nScout curled beside the heater with a happy sigh.",
+      "image": "scene-station.png",
+      "ending": "You opened the warm mountain shelter!"
+    },
+    "ending-signal": {
+      "text": "Mara fitted the new cable and the radio light turned green. A clear voice answered from the valley station.\n\nTom sent their position, the weather and one extra message: Scout would like a biscuit.",
+      "image": "scene-station.png",
+      "ending": "You brought the mountain radio back!"
+    },
+    "ending-forecast": {
+      "text": "The repaired sensor began to turn in the wind. It measured a fast fall in air pressure, warning that heavy snow was coming.\n\nMara sent the warning, and every team below had time to prepare.",
+      "image": "scene-station.png",
+      "ending": "You spotted the storm in time!"
+    }
+  }
+}
