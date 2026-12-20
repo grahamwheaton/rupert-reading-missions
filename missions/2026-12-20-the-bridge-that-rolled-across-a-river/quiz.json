@@ -1,0 +1,19 @@
+{
+  "questions": [
+    {
+      "text": "What were the bridge sides made from?",
+      "choices": ["Steel panels", "Tree branches"],
+      "correct": 1
+    },
+    {
+      "text": "Where was most of the bridge built?",
+      "choices": ["Under the river", "On one river bank"],
+      "correct": 2
+    },
+    {
+      "text": "What helped the bridge move forwards?",
+      "choices": ["Rollers", "Boat sails"],
+      "correct": 1
+    }
+  ]
+}
