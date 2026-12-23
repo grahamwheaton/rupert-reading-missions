@@ -1,0 +1,12 @@
+{
+  "title": "The Wheel That Hung in the Air",
+  "type": "Fiction",
+  "subtitle": "A differential-lock escape with Tom and Scout",
+  "blurb": "A 4x4 stops with one wheel hanging over a deep rut. Tom discovers how a hidden lock can send turning power to the tyre that still has grip.",
+  "tags": [
+    { "icon": "terrain", "text": "4x4 recovery" },
+    { "icon": "settings", "text": "Differential lock facts" },
+    { "icon": "book", "text": "~5 min read" },
+    { "icon": "star", "text": "3 challenge questions" }
+  ]
+}
