@@ -1,0 +1,24 @@
+{
+  "title": "The Christmas Eve Snow Run",
+  "type": "Fiction",
+  "subtitle": "A snowy delivery with Tom and Scout",
+  "blurb": "Snow blocks the short road to the village hall. Can Tom and Scout help a tracked snowcat get the party lamps there in time?",
+  "tags": [
+    {
+      "icon": "terrain",
+      "text": "Snow hauling"
+    },
+    {
+      "icon": "wrench",
+      "text": "Snowcat tracks"
+    },
+    {
+      "icon": "book",
+      "text": "~5 min read"
+    },
+    {
+      "icon": "star",
+      "text": "3 challenge questions"
+    }
+  ]
+}
